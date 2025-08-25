@@ -1,0 +1,1 @@
+For now documentation is best viewed on Gitbook or in your IDE previewer.
